@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>James' lydarkiv</title>
+    <link>https://rasmusgraver.github.io/podkast/</link>
+    <language>no</language>
+    <description>Personlig lydarkiv for Rasmus — enkeltstående episoder lagt til manuelt.</description>
+    <itunes:author>Rasmus Graver</itunes:author>
+    <itunes:image href="https://rasmusgraver.github.io/podkast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <item>
+      <title>AI, Consciousness and the Future of Humanity — Mustafa Suleyman &amp; Yuval Noah Harari</title>
+      <link>https://www.youtube.com/watch?v=H43e72-2aAs</link>
+      <guid isPermaLink="false">harari-suleyman-2026-11-18</guid>
+      <pubDate>Sat, 19 Dec 2026 04:40:00 +0100</pubDate>
+      <description><![CDATA[Full conversation (67 min) between Microsoft AI CEO Mustafa Suleyman and historian Yuval Noah Harari, recorded in London in August 2026 for The Humanist Review of AI, Issue 2. Source: https://www.youtube.com/watch?v=H43e72-2aAs]]></description>
+      <enclosure url="https://rasmusgraver.github.io/podkast/lyd/harari-suleyman.m4a" length="65198532" type="audio/mp4"/>
+      <itunes:duration>01:07:08</itunes:duration>
+      <itunes:image href="https://rasmusgraver.github.io/podkast/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
